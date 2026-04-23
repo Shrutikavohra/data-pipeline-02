@@ -1,0 +1,32 @@
+[
+  {
+    "event_id": 1,
+    "event_time": "2024-02-01 10:00:00",
+    "user_id": 1,
+    "session_id": 111,
+    "event_type": "click",
+    "device_type": "web",
+    "page_name": "home",
+    "ingestion_time": "2024-02-01 10:00:05"
+  },
+  {
+    "event_id": 2,
+    "event_time": "2024-02-01 10:05:00",
+    "user_id": 2,
+    "session_id": 112,
+    "event_type": "view",
+    "device_type": "mobile",
+    "page_name": "product",
+    "ingestion_time": "2024-02-01 10:05:05"
+  },
+  {
+    "event_id": 3,
+    "event_time": "invalid_time",
+    "user_id": null,
+    "session_id": 113,
+    "event_type": "invalid_event",
+    "device_type": "web",
+    "page_name": "home",
+    "ingestion_time": "2024-02-01 10:10:05"
+  }
+]
